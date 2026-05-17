@@ -1,4 +1,4 @@
-from grading import is_valid_score,classify_score
+from grading import is_valid_score,classify_score,give_advice
 from report_writer import build_report,save_report
 from file_manager import organize_report 
 
@@ -23,6 +23,7 @@ try:
             print(result)
 
             print(report)
+            print("Advice:", give_advice(score))
             print(f"Report saved to: {filename}")
 
 except ValueError:

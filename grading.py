@@ -4,7 +4,20 @@ def is_valid_score(score):
 def classify_score(score):
     if score >= 85:
         return "Excellent"
+    elif score >= 70:
+        return "Good"
     elif score >= 50:
         return "Passed"
     else:
         return "Failed"
+
+def give_advice(score):
+    if score >= 85:
+        return "Try advanced exercises."
+    elif score >= 70:
+        return "Review small mistakes and practice more."
+    elif score >= 50:
+        return "You passed, but you need more practice."
+    else:
+        return "You need support and should review the basics."
+
